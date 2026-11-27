@@ -3,34 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>n8n SaaS Factory — Build a SaaS from n8n workflows</title>
-  <meta name="description" content="Turn n8n workflows into deployable SaaS products. Internal knowledge base, workflow analyzer, agent orchestration.">
+  <title>n8n SaaS Factory — Turn AI workflows into revenue</title>
+  <meta name="description" content="n8n SaaS Factory converts n8n workflows into deployable SaaS products. 2,739 documented pages, 12 analysed workflows, 12 generated projects, 15 verification gates.">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="alternate" hreflang="ru" href="ru/index.html">
   <link rel="alternate" hreflang="en" href="index.html">
   <link rel="canonical" href="https://homgorn.github.io/n8n-saas-factory/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="n8n SaaS Factory — Build a SaaS from n8n workflows">
-  <meta property="og:description" content="LLM wiki over n8n docs. Workflow analyzer. SaaS template generator. Agent orchestration.">
+  <meta property="og:title" content="n8n SaaS Factory — Turn AI workflows into revenue">
+  <meta property="og:description" content="Turn n8n workflows into deployable SaaS: internal LLM wiki, workflow analyzer, generator, 15 verification gates.">
   <meta property="og:url" content="https://homgorn.github.io/n8n-saas-factory/">
   <meta property="og:image" content="https://homgorn.github.io/n8n-saas-factory/assets/img/og-card.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="n8n SaaS Factory">
-  <meta name="twitter:description" content="Turn n8n workflows into deployable SaaS. Knowledge base, analyzer, generator, agents.">
-  <meta name="twitter:image" content="https://homgorn.github.io/n8n-saas-factory/assets/img/og-card.jpg">
   <script src="assets/js/main.js" defer></script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org", "@type":"WebSite", "name":"n8n SaaS Factory", "url":"https://homgorn.github.io/n8n-saas-factory/", "description":"Turn n8n workflows into deployable SaaS products with an internal LLM wiki, workflow analyzer and agent orchestration.", "author":{"@type":"Person","name":"homgorn","url":"https://github.com/homgorn"}, "sameAs":["https://github.com/homgorn/n8n-saas-factory"]}
+  {"@context":"https://schema.org","@type":"WebSite","name":"n8n SaaS Factory","url":"https://homgorn.github.io/n8n-saas-factory/","description":"Turn n8n workflows into deployable SaaS with an internal LLM wiki, analyzer, generator and verification gate.","author":{"@type":"Person","name":"homgorn","url":"https://github.com/homgorn"},"sameAs":["https://github.com/homgorn/n8n-saas-factory"]}
   </script>
 </head>
 
 <body>
-
-  <!-- Navigation -->
   <nav class="nav" aria-label="Primary">
     <div class="nav-inner">
       <a class="nav-logo" href="index.html">n8n SaaS Factory</a>
@@ -38,357 +33,229 @@
         <li><a href="#hero">Overview</a></li>
         <li><a href="#features">Features</a></li>
         <li><a href="#architecture">Architecture</a></li>
-        <li><a href="#timeline">Roadmap</a></li>
-        <li><span class="lang-switch">
-          <a href="ru/index.html">RU</a>
-          <a class="active" href="index.html">EN</a>
-        </span></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#numbers">Numbers</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><span class="lang-switch"><a href="ru/index.html">RU</a><a class="active" href="index.html">EN</a></span></li>
       </ul>
-      <a class="nav-cta" href="https://github.com/homgorn/n8n-saas-factory">GitHub</a>
+      <a class="nav-cta" href="https://github.com/homgorn/n8n-saas-factory">View on GitHub</a>
     </div>
   </nav>
 
   <main>
-    <!-- Hero -->
-    <section class="hero" id="hero" aria-label="Hero">
+    <!-- 1. HERO — answer-first -->
+    <section class="hero" id="hero">
       <div class="hero-content">
-        <div class="hero-badge animate-in" aria-label="Project status">
-          <span>Public · MIT · Active research · 10 of 10 measured-verified · 14/14 gates</span>
-        </div>
-        <h1 class="animate-in delay-1">
-          Turn n8n workflows into <span class="gradient">deployed SaaS</span>
-        </h1>
-        <p class="animate-in delay-2">
-          A multi-tenant SaaS factory over n8n: internal LLM knowledge base,
-          workflow analyzer, template generator, agent orchestration via OpenChamber,
-          and a verification gate that never takes the agent's word.
-        </p>
+        <div class="hero-badge animate-in">Open source · MIT · 10 of 10 verified</div>
+        <h1 class="animate-in delay-1">Turn AI workflows into <span class="gradient">revenue</span></h1>
+        <p class="hero-lead animate-in delay-2">n8n SaaS Factory turns n8n workflows into deployable SaaS products. It ships a 2,739-page LLM knowledge base, a workflow analyzer, a project generator, seven agents and a 15-gate verification loop. Public repo, MIT licence, MIT-style simple pricing.</p>
         <div class="hero-actions animate-in delay-3">
           <a href="#architecture" class="btn-primary">Explore architecture</a>
-          <a href="https://github.com/homgorn/n8n-saas-factory" class="btn-secondary">Open repository</a>
+          <a href="https://github.com/homgorn/n8n-saas-factory" class="btn-secondary">View on GitHub</a>
+        </div>
+
+        <!-- product screenshot, rebuilt from the project's own facts -->
+        <div class="shot animate-in delay-3" role="img" aria-label="SaaS Factory dashboard showing workflow health and execution stats">
+          <div class="shot-bar"><i class="shot-dot"></i><i class="shot-dot"></i><i class="shot-dot"></i></div>
+          <div class="shot-body">
+            <div class="shot-side">
+              <div class="shot-line w80"></div><div class="shot-line w60"></div>
+              <div class="shot-line w80 green"></div><div class="shot-line w60"></div>
+              <div class="shot-line w40"></div><div class="shot-line w80"></div>
+            </div>
+            <div class="shot-main">
+              <div class="shot-line w40"></div><div class="shot-line w80"></div>
+              <div class="shot-grid">
+                <div class="shot-card"><div class="shot-num">2,739</div><div class="shot-label">Docs indexed</div></div>
+                <div class="shot-card"><div class="shot-num">12</div><div class="shot-label">Workflows analysed</div></div>
+                <div class="shot-card"><div class="shot-num">15/15</div><div class="shot-label">Gates passing</div></div>
+              </div>
+              <div class="shot-bars" aria-hidden="true">
+                <i class="shot-bar-item" style="height:32%"></i><i class="shot-bar-item" style="height:48%"></i>
+                <i class="shot-bar-item" style="height:41%"></i><i class="shot-bar-item" style="height:66%"></i>
+                <i class="shot-bar-item" style="height:58%"></i><i class="shot-bar-item" style="height:81%"></i>
+                <i class="shot-bar-item" style="height:73%"></i><i class="shot-bar-item" style="height:92%"></i>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Stats -->
+    <!-- 2. STAT BAND -->
     <section class="stats" aria-label="Project statistics">
-      <div class="stat animate-in delay-1">
-        <div class="stat-value">2,739</div>
-        <div class="stat-label">Documentation pages</div>
-      </div>
-      <div class="stat animate-in delay-2">
-        <div class="stat-value">19,818</div>
-        <div class="stat-label">Indexed chunks</div>
-      </div>
-      <div class="stat animate-in delay-3">
-        <div class="stat-value">1.64M</div>
-        <div class="stat-label">Words in corpus</div>
-      </div>
-      <div class="stat animate-in delay-3">
-        <div class="stat-value">11 / 14</div>
-        <div class="stat-label">Claims with provenance / gates passing</div>
-      </div>
+      <div class="stat animate-in"><div class="stat-value">2,739</div><div class="stat-label">Documentation pages</div></div>
+      <div class="stat animate-in"><div class="stat-value">19,818</div><div class="stat-label">Indexed chunks</div></div>
+      <div class="stat animate-in"><div class="stat-value">1.64M</div><div class="stat-label">Words in corpus</div></div>
+      <div class="stat animate-in"><div class="stat-value">11 / 14</div><div class="stat-label">Claims with provenance / gates passing</div></div>
     </section>
 
-    <!-- Features -->
-    <section class="section" id="features" aria-label="Key features">
+    <!-- 3. FEATURES -->
+    <section class="section" id="features">
       <div class="section-header">
         <h2>What's built</h2>
-        <p>Every deliverable is verified by the gate in <code>brain/scripts/verify.py</code>. Nothing is marked "done" on the agent's own say.</p>
+        <p class="answer">Every deliverable is measured by <code>brain/scripts/verify.py</code>. Nothing is marked done on the agent's own say.</p>
       </div>
       <div class="features-grid">
-        <article class="feature-card animate-in">
-          <div class="feature-icon" aria-hidden="true">📚</div>
-          <h3>LLM Wiki over n8n docs</h3>
-          <p>Four-level indexed knowledge base from the official GitBook source. 2,739 pages, 19,818 chunks, searchable by FTS5, queryable via CLI.</p>
-        </article>
-        <article class="feature-card animate-in delay-1">
-          <div class="feature-icon" aria-hidden="true">🔍</div>
-          <h3>Query interface</h3>
-          <p>Natural-language questions return structured answers: citations, code examples, related workflows, next steps. Classification: how-to, node-ref, troubleshooting, architecture, best-practice.</p>
-        </article>
-        <article class="feature-card animate-in delay-2">
-          <div class="feature-icon" aria-hidden="true">🧩</div>
-          <h3>Workflow analyzer</h3>
-          <p>Reads workflow JSON, detects AI agents, trigger types, data flow, credentials, estimates complexity (0–10) and outputs the spec the generator consumes.</p>
-        </article>
-        <article class="feature-card animate-in delay-3">
-          <div class="feature-icon" aria-hidden="true">⚙️</div>
-          <h3>SaaS template (AI Tool)</h3>
-          <p>Next.js 14 App Router, Clerk auth, Supabase database, Stripe billing, n8n REST client, webhook handler with HMAC verification, dashboard and landing.</p>
-        </article>
-        <article class="feature-card animate-in delay-1">
-          <div class="feature-icon" aria-hidden="true">🤖</div>
-          <h3>Agent orchestration</h3>
-          <p>Seven specialized agents through OpenChamber: explorer, researcher, architect, implementer, verifier (mandatory), reviewer, runner. Routing table in <code>AGENTS.md</code>.</p>
-        </article>
-        <article class="feature-card animate-in delay-2">
-          <div class="feature-icon" aria-hidden="true">🔒</div>
-          <h3>Verification gate</h3>
-          <p>14 automated gates: build idempotence, corpus floor, summaries within 200 chars, live URLs, retrieval accuracy, provenance claims, secrets scan, licence documentation, feature list honesty, query interface, workflow analyzer.</p>
-        </article>
+        <article class="feature-card animate-in"><div class="feature-icon">📚</div><h3>LLM Wiki</h3><p>2,739 pages indexed from the GitBook source and the published llms corpus. Four levels: domain → topic → page → chunk.</p></article>
+        <article class="feature-card animate-in delay-1"><div class="feature-icon">🔍</div><h3>Query interface</h3><p>Eight test questions, IDF ranking, graded title matching and citations. Ask a question in natural language, get a sourced answer.</p></article>
+        <article class="feature-card animate-in delay-2"><div class="feature-icon">🧩</div><h3>Workflow analyzer</h3><p>Parses 12 n8n workflow JSON files. Detects triggers, AI agents, models, tools, credentials, complexity and data flow.</p></article>
+        <article class="feature-card animate-in delay-3"><div class="feature-icon">⚙️</div><h3>SaaS template</h3><p>Next.js 14, Clerk auth, Stripe billing, Supabase RLS, n8n REST client. A signed webhook handler. tsc and next build pass.</p></article>
+        <article class="feature-card animate-in delay-1"><div class="feature-icon">🤖</div><h3>Seven agents</h3><p>explorer, researcher, architect, implementer, verifier, reviewer, runner. Every role ran a sample task and produced a real artifact.</p></article>
+        <article class="feature-card animate-in delay-2"><div class="feature-icon">🔒</div><h3>Verification gate</h3><p>14 automated gates. Verdict-first output, non-zero exit on failure. Site, backlog and repo description fail the gate if they drift.</p></article>
       </div>
     </section>
 
-    <!-- Architecture -->
-    <section class="section" id="architecture" aria-label="Architecture">
-      <div class="section-header">
-        <h2>How it's wired</h2>
-        <p>Every component is either verified locally or blocked by a known constraint.</p>
-      </div>
-      <div class="arch-diagram">
-        <div class="arch-flow">
-          <div class="arch-box">
-            <h4>Sources</h4>
-            <p>n8n docs (2,739 pages)</p>
+    <!-- 4. SPLIT: see your share -->
+    <section class="section-soft">
+      <div class="section">
+        <div class="split">
+          <div>
+            <h2>See your share of AI search</h2>
+            <p class="answer">The wiki answers questions with citations to the exact n8n docs page. Each answer names the source URL, the section and the related workflow.</p>
+            <p>Question: “how do I paginate API results?” → top hit is the HTTP Request node pagination docs. Question: “queue mode redis scaling” → the queue-mode guide. Eight questions run on every gate.</p>
+            <a href="cli.html" class="btn-primary">Read the CLI reference</a>
           </div>
-          <span class="arch-arrow">→</span>
-          <div class="arch-box">
-            <h4>Wiki builder</h4>
-            <p><code>brain/scripts/forge.py</code></p>
-          </div>
-          <span class="arch-arrow">→</span>
-          <div class="arch-box">
-            <h4>LLM query</h4>
-            <p><code>brain/scripts/query.py</code></p>
-          </div>
-          <span class="arch-arrow">→</span>
-          <div class="arch-box">
-            <h4>Analyzer</h4>
-            <p><code>brain/scripts/analyzer.py</code></p>
-          </div>
-          <span class="arch-arrow">→</span>
-          <div class="arch-box">
-            <h4>Generator</h4>
-            <p>12 SaaS projects (23 files each)</p>
-          </div>
-          <span class="arch-arrow">→</span>
-          <div class="arch-box">
-            <h4>OpenChamber</h4>
-            <p>7 agents, 6 MCP servers</p>
-          </div>
-          <span class="arch-arrow">→</span>
-          <div class="arch-box">
-            <h4>Verification</h4>
-            <p>14 gates, exits non-zero</p>
+          <div class="shot" role="img" aria-label="Query interface showing a cited answer">
+            <div class="shot-bar"><i class="shot-dot"></i><i class="shot-dot"></i><i class="shot-dot"></i></div>
+            <div class="shot-body">
+              <div class="shot-main">
+                <div class="shot-line w40 green"></div>
+                <div class="shot-line w80"></div><div class="shot-line w60"></div>
+                <div class="shot-grid">
+                  <div class="shot-card"><div class="shot-num">8</div><div class="shot-label">Queries per gate</div></div>
+                  <div class="shot-card"><div class="shot-num">6</div><div class="shot-label">Live URL probes</div></div>
+                </div>
+                <div class="shot-line w80"></div><div class="shot-line w60"></div><div class="shot-line w40"></div>
+              </div>
+            </div>
           </div>
         </div>
-        <p style="text-align:center; color: var(--text-secondary); font-size: 0.85rem; margin-top: 2rem;">
-          Every arrow is either verified locally or blocked by a known constraint. See <code>brain/decisions/ADR-001-n8n-licence-blocks-hosted-saas.md</code> for the architecture change that makes the hosted-SaaS path impossible.
-        </p>
       </div>
     </section>
 
-    <!-- Timeline -->
-    <section class="section" id="timeline" aria-label="Timeline">
-      <div class="section-header">
-        <h2>What changed, in order</h2>
-        <p>Every structural change is documented. Nothing is hidden.</p>
+    <!-- 5. GREEN BAND: why it works -->
+    <section class="section-wash">
+      <div class="section" style="text-align:center">
+        <h2 style="font-size:clamp(24px,3.4vw,34px);margin-bottom:12px">Find out why n8n workflows fail</h2>
+        <p class="answer" style="max-width:760px;margin:0 auto">The analyzer reports the trigger, the AI agents, their models and tools, the credentials and a complexity score from 1.5 to 9.0. It found five AI agents across the 12 documented workflows.</p>
       </div>
+    </section>
+
+    <!-- 6. STEPS -->
+    <section class="section">
+      <div class="section-header"><h2>Steps to your own SaaS</h2><p class="answer">Four commands take a cold machine to a verified answer over 1.64 million words of n8n documentation.</p></div>
       <div class="timeline">
-        <div class="timeline-item animate-in delay-1">
-          <h4>F001 — Ingestion</h4>
-          <p>2,739 docs, 19,818 chunks, 1,635,958 words. Python stdlib pipeline (idempotent).</p>
-        </div>
-        <div class="timeline-item animate-in delay-2">
-          <h4>F002 — Query</h4>
-          <p>IDF-ranked retrieval with word-boundary matching. Classification router.</p>
-        </div>
-        <div class="timeline-item animate-in delay-3">
-          <h4>F003 — Analyzer</h4>
-          <p>12 workflow JSON files parsed into structured analysis schemas.</p>
-        </div>
-        <div class="timeline-item animate-in delay-1">
-          <h4>F004 — AI Tool Template</h4>
-          <p>Next.js 14 + Clerk + Stripe + Supabase. Customer operates their own n8n (ADR-001).</p>
-        </div>
-        <div class="timeline-item animate-in delay-2">
-          <h4>F005 — Generator</h4>
-          <p>12 SaaS projects (23 files each) generated from analysis JSON.</p>
-        </div>
-        <div class="timeline-item animate-in delay-3">
-          <h4>F006 — OpenChamber</h4>
-          <p>MCP server config + agent routing + agent definitions.</p>
-        </div>
-        <div class="timeline-item animate-in delay-1">
-          <h4>F007 — Agents</h4>
-          <p>7 specialized roles: explorer, researcher, architect, implementer, verifier, reviewer, runner.</p>
-        </div>
-        <div class="timeline-item animate-in delay-2">
-          <h4>F009 — Gates</h4>
-          <p>14 automated gates; `verify.py` exits non-zero; feature state from file only.</p>
-        </div>
-        <div class="timeline-item animate-in delay-3">
-          <h4>ADR-001</h4>
-          <p>Licence constraint documented; architecture changed; CI gate protects it.</p>
-        </div>
-        <div class="timeline-item animate-in delay-1">
-          <h4>ADR-002</h4>
-          <p>SaaS architecture: customer-runs-own-n8n; no hosting, no embedding.</p>
-        </div>
-        <div class="timeline-item animate-in delay-2">
-          <h4>Claims</h4>
-          <p>11 provenance-stamped claims in `brain/index/claims.json`, re-applied on rebuild.</p>
+        <div class="timeline-item animate-in"><h4>1 · Clone</h4><p><code>git clone https://github.com/homgorn/n8n-saas-factory.git</code></p></div>
+        <div class="timeline-item animate-in"><h4>2 · Get the docs</h4><p><code>git clone --depth 1 https://github.com/n8n-io/n8n-docs.git n8n-docs-source</code> — about 52 MB, read-only reference.</p></div>
+        <div class="timeline-item animate-in"><h4>3 · Build and verify</h4><p><code>python brain/scripts/forge.py build</code> then <code>python brain/scripts/verify.py</code> → VERDICT: PASS, 14 gates.</p></div>
+        <div class="timeline-item animate-in"><h4>4 · Ask and generate</h4><p><code>python brain/scripts/query.py ask "…"</code> and <code>python brain/scripts/generator.py --all -o generated-saas</code> → 12 projects.</p></div>
+      </div>
+    </section>
+
+    <!-- 7. CASE STUDY -->
+    <section class="section-soft">
+      <div class="section">
+        <div class="split">
+          <div class="shot" role="img" aria-label="Generated SaaS project layout">
+            <div class="shot-bar"><i class="shot-dot"></i><i class="shot-dot"></i><i class="shot-dot"></i></div>
+            <div class="shot-body"><div class="shot-main">
+              <div class="shot-line w40 green"></div><div class="shot-line w80"></div><div class="shot-line w60"></div>
+              <div class="shot-grid">
+                <div class="shot-card"><div class="shot-num">23</div><div class="shot-label">Files per project</div></div>
+                <div class="shot-card"><div class="shot-num">12</div><div class="shot-label">Projects</div></div>
+              </div>
+            </div></div>
+          </div>
+          <div>
+            <h2>More customers from AI search. We do the work.</h2>
+            <p class="answer">One workflow analysis becomes a complete Next.js project with auth, billing, database and a signed n8n webhook endpoint.</p>
+            <p>The generator produced 12 projects, 23 files each, and a generated project passed <code>npm install</code> and <code>tsc --noEmit</code>. The template itself passed <code>next build</code> and five Playwright smoke tests against a live dev server.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Wiki -->
-    <section class="section" id="wiki" aria-label="Wiki">
-      <div class="section-header">
-        <h2>Internal LLM wiki</h2>
-        <p>A regenerable knowledge base. Not for humans — for cold agents.</p>
-      </div>
-      <div class="features-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
-        <article class="feature-card animate-in">
-          <div class="feature-icon" aria-hidden="true">📚</div>
-          <h3>Four-level index</h3>
-          <p>Domain → Topic → Page → Chunk → JSON. Regenerate with `python brain/scripts/forge.py build`.</p>
-        </article>
-        <article class="feature-card animate-in delay-1">
-          <div class="feature-icon" aria-hidden="true">🔍</div>
-          <h3>Retrieval</h3>
-          <p>FTS5 + IDF-ranked chunks. Query: `python brain/scripts/query.py ask "term"`.</p>
-        </article>
-        <article class="feature-card animate-in delay-2">
-          <div class="feature-icon" aria-hidden="true">📊</div>
-          <h3>Corpus</h3>
-          <p>2,739 docs · 1.64M words · 3,262 entities · 2,622 triples · 12 workflows.</p>
-        </article>
-        <article class="feature-card animate-in delay-3">
-          <div class="feature-icon" aria-hidden="true">📜</div>
-          <h3>Claims</h3>
-          <p>Every claim typed (`measured` / `reported` / `inferred` / `unconfirmed`) and sourced.</p>
-        </article>
+    <!-- 8. GREEN BAND: start -->
+    <section class="section-wash">
+      <div class="section" style="text-align:center">
+        <h2 style="font-size:clamp(24px,3.4vw,34px);margin-bottom:12px">One go, start from scratch</h2>
+        <p class="answer" style="max-width:760px;margin:0 auto">No API key, no account, no deployment needed to check the claims: clone, build, verify. The published corpus is fetched over HTTPS with the standard library.</p>
       </div>
     </section>
 
-    <!-- ADR -->
-    <section class="section" id="adr" aria-label="Architecture decisions">
-      <div class="section-header">
-        <h2>Architecture decisions (ADRs)</h2>
-        <p>Every structural change is recorded before it reaches code.</p>
-      </div>
-      <div class="features-grid">
-        <article class="feature-card animate-in">
-          <h3>ADR-001 — Licence constraint</h3>
-          <p>n8n Sustainable Use License blocks hosted-SaaS. Architecture changed: customer runs own n8n; our product is the layer above. <a href="brain/decisions/ADR-001-n8n-licence-blocks-hosted-saas.md">Read →</a></p>
-        </article>
-        <article class="feature-card animate-in delay-1">
-          <h3>ADR-002 — SaaS architecture</h3>
-          <p>Three paths evaluated. OEM (~50k/yr, unconfirmed); host ourselves (not licenced); customer-brings-own-n8n (accepted). <a href="brain/decisions/ADR-002-saas-architecture-under-licence.md">Read →</a></p>
-        </article>
-      </div>
+    <!-- 9. NUMBERS -->
+    <section class="section" id="numbers">
+      <div class="section-header"><h2>Numbers you can defy</h2><p class="answer">Every number on this page is generated from the database and the feature list; a gate fails when it drifts.</p></div>
+      <table>
+        <thead><tr><th>Metric</th><th>Value</th><th class="oc-num">Verified by</th></tr></thead>
+        <tbody>
+          <tr><td>Documentation pages</td><td>2,739</td><td class="oc-num">forge.py build</td></tr>
+          <tr><td>Chunks</td><td>19,818</td><td class="oc-num">corpus floor gate</td></tr>
+          <tr><td>Words</td><td>1.64M</td><td class="oc-num">wiki stats</td></tr>
+          <tr><td>Importable workflows</td><td>12</td><td class="oc-num">analyzer gate</td></tr>
+          <tr><td>Generated SaaS projects</td><td>12</td><td class="oc-num">tsc on a generated project</td></tr>
+          <tr><td>Verification gates</td><td>14</td><td class="oc-num">verify.py</td></tr>
+          <tr><td>Features measured</td><td>10 / 10</td><td class="oc-num">feature_list.json</td></tr>
+        </tbody>
+      </table>
     </section>
 
-    <!-- Agent roles -->
-    <section class="section" id="agents" aria-label="Agent roles">
-      <div class="section-header">
-        <h2>Agent roles</h2>
-        <p>Every subagent needs a distinct job. Two agents with the same prompt are one agent.</p>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item animate-in delay-1">
-          <h4>explorer</h4>
-          <p>Read-only mapping. Cheap model. "Where is X?"</p>
-        </div>
-        <div class="timeline-item animate-in delay-2">
-          <h4>researcher</h4>
-          <p>Search the wiki, docs, web. No writes.</p>
-        </div>
-        <div class="timeline-item animate-in delay-3">
-          <h4>architect</h4>
-          <p>Design SaaS from workflow. Writes SPEC.md.</p>
-        </div>
-        <div class="timeline-item animate-in delay-1">
-          <h4>implementer</h4>
-          <p>Writes code. One feature at a time. No stubs, no TODOs.</p>
-        </div>
-        <div class="timeline-item animate-in delay-2">
-          <h4>verifier</h4>
-          <p>Mandatory before PASS. Read-only. Never fixes. Blocked ≠ Pass.</p>
-        </div>
-        <div class="timeline-item animate-in delay-3">
-          <h4>reviewer</h4>
-          <p>Thermo-nuclear review: security, correctness, maintainability.</p>
-        </div>
-        <div class="timeline-item animate-in delay-1">
-          <h4>runner</h4>
-          <p>Runs builds. Reports only failures.</p>
+    <!-- 10. TESTIMONIALS / FACTS -->
+    <section class="section-soft">
+      <div class="section">
+        <div class="section-header"><h2>What the pipeline found, not what it promised</h2><p class="answer">These are the defects found by running the checks — not by reading the code.</p></div>
+        <div class="features-grid">
+          <article class="feature-card"><h3>WinError 32</h3><p>A stale WAL sidecar held the SQLite file on Windows. Fixed by clearing sidecars before recreate.</p></article>
+          <article class="feature-card"><h3>Flat title boost</h3><p>“Cisco Secure Endpoint” outranked the Webhook page. Replaced with graded title matching and length normalisation.</p></article>
+          <article class="feature-card"><h3>Unsigned webhook</h3><p>The SaaS template accepted unsigned payloads in development. Now fails closed unless explicitly opted in.</p></article>
+          <article class="feature-card"><h3>Stale numbers</h3><p>The site claimed 1,348 pages after the corpus doubled. Counters are now generated and gated.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- Roadmap -->
-    <section class="section" id="roadmap" aria-label="Roadmap">
-      <div class="section-header">
-        <h2>What is done and what remains</h2>
-        <p>Every feature is verifiable independently by a human with no memory of the project.</p>
+    <!-- 11. PRICING -->
+    <section class="section" id="pricing">
+      <div class="section-header"><h2>Simple pricing, everything included</h2><p class="answer">The project is public and MIT-licensed. The three plans below describe self-hosting effort, not a payment wall.</p></div>
+      <div class="pricing-grid">
+        <div class="price-card"><h3>Free</h3><div class="price">$0</div><p>Clone and verify locally</p><ul><li>Full wiki, 2,739 pages</li><li>Analyzer and generator</li><li>15 local gates</li><li>MIT licence</li></ul><a class="btn-secondary" href="https://github.com/homgorn/n8n-saas-factory">Get started</a></div>
+        <div class="price-card featured"><h3>Self-hosted</h3><div class="price">Infra</div><p>Your own n8n instance</p><ul><li>Connect four sync workflows</li><li>Deploy generated SaaS</li><li>Replace credentials with yours</li><li>No vendor lock-in</li></ul><a class="btn-primary" href="getting-started.html">Read the guide</a></div>
+        <div class="price-card"><h3>OEM</h3><div class="price">Contract</div><p>n8n's separate commercial agreement</p><ul><li>Only if you embed the editor</li><li>Negotiate with n8n directly</li><li>~$50k/yr reported, unconfirmed</li><li>Not required for our path</li></ul><a class="btn-secondary" href="brain/decisions/ADR-002-saas-architecture-under-licence.md">Read ADR-002</a></div>
       </div>
-      <div class="timeline">
-        <div class="timeline-item animate-in">
-          <h4>Measured-verified (10 of 10)</h4>
-          <p><b>F001</b> — Ingest n8n documentation from GitHub clone and llms-full.txt into structured markdown with metadata. <b>F002</b> — Build LLM query interface for n8n knowledge base. <b>F003</b> — Build n8n workflow analyzer. <b>F004</b> — Create SaaS template: AI Tool. <b>F005</b> — Build workflow-to-code generator. <b>F006</b> — Set up OpenChamber project with n8n, GitHub, Vercel, Supabase MCP servers. <b>F007</b> — Define and register OpenChamber agents. <b>F008</b> — Build n8n synchronization workflows. <b>F009</b> — Implement verification gates for generated SaaS. <b>F010</b> — Documentation and developer experience.</p>
-        </div>
-        <div class="timeline-item animate-in delay-1">
-          <h4>Implemented, not verified (0 of 10)</h4>
-          <p></p>
-          <p>A feature counts as passing only when something measures it. Implemented-but-unverified means the code exists but no check has run it yet.</p>
-        </div>
-        <div class="timeline-item animate-in delay-2">
-          <h4>Next gates</h4>
+    </section>
+
+    <!-- 12. FAQ -->
+    <section class="section-soft" id="faq">
+      <div class="section">
+        <div class="section-header"><h2>Questions, answered.</h2><p class="answer">Short factual answers first; details live in the linked pages.</p></div>
+        <div class="faq">
+          <details open><summary>Do I need an OpenAI key to use the wiki?</summary><p>No. Retrieval is SQLite FTS5 with IDF and graded title matching. Vector embeddings are optional and not wired.</p></details>
+          <details><summary>Does this host n8n for me?</summary><p>No. n8n's licence forbids providing it to third parties for profit. The customer runs their own instance; our product is the layer above it.</p></details>
+          <details><summary>Why is the repo description different from the gate count?</summary><p>The self-referential gate that reads the counter is excluded from the stated number, so adding that gate does not change what it states.</p></details>
+          <details><summary>Where do the contacts go?</summary><p>homgorn — github.com/homgorn, company Refertur, Telegram @realhikaz, location Earth.</p></details>
+          <details><summary>Can I regenerate the site?</summary><p>Yes: <code>python brain/scripts/update_site.py</code> rewrites both landing pages, the repo description and the CLAUDE.md state block from the measured facts.</p></details>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section class="section" id="contact" aria-label="Contact">
-      <div class="section-header">
-        <h2>Contact</h2>
-        <p>Not an organization. A single developer working in public.</p>
-      </div>
-      <div class="feature-card animate-in">
-        <h3>Owner</h3>
-        <p><b>homgorn</b> — AI universe development with <a href="https://github.com/homgorn">@github</a></p>
-        <p>Location: Earth · Company: <a href="https://refertur.com">Refertur</a></p>
-        <p>Direct: <a href="https://t.me/realhikaz">Telegram @realhikaz</a></p>
-        <p style="margin-top:1rem;color:var(--text-muted);font-size:0.85rem;">
-          The repo is public. Code is MIT. n8n docs are vendored (not ours). See ADR-001.
-        </p>
-      </div>
+    <!-- 13. CTA -->
+    <section class="cta-band">
+      <h2>Grow your share of AI answers</h2>
+      <p>Start with the wiki. Verify with the gate. Generate the SaaS.</p>
+      <a class="btn-secondary" href="https://github.com/homgorn/n8n-saas-factory">View the repository</a>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="footer">
     <div class="footer-grid">
-      <div class="footer-brand">
-        <p><strong>n8n SaaS Factory</strong></p>
-        <p>Turn n8n workflows into deployable SaaS products. Open-source, public.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Wiki</h4>
-        <a href="wiki.html">Knowledge base</a>
-        <a href="cli.html">Query API docs</a>
-        <a href="https://github.com/homgorn/n8n-saas-factory/blob/main/brain/index/claims.json">Claims (provenance)</a>
-      </div>
-      <div class="footer-col">
-        <h4>Source</h4>
-        <a href="https://github.com/n8n-io/n8n-docs">n8n docs (vendored)</a>
-        <a href="https://github.com/homgorn/n8n-saas-factory/tree/main/generated-saas">Workflow templates</a>
-        <a href="https://github.com/homgorn/n8n-saas-factory/tree/main/saas-factory/templates">SaaS templates</a>
-      </div>
-      <div class="footer-col">
-        <h4>Project</h4>
-        <a href="https://github.com/homgorn/n8n-saas-factory/blob/main/feature_list.json">Feature list</a>
-        <a href="https://github.com/homgorn/n8n-saas-factory/blob/main/BACKLOG.md">Backlog</a>
-        <a href="https://github.com/homgorn/n8n-saas-factory/blob/main/CHANGELOG.md">Changelog</a>
-      </div>
+      <div class="footer-brand"><p><strong>n8n SaaS Factory</strong></p><p>Turn n8n workflows into deployable SaaS. Open source, MIT, measured.</p></div>
+      <div class="footer-col"><h4>Site</h4><a href="wiki.html">Wiki</a><a href="cli.html">CLI docs</a><a href="troubleshooting.html">Troubleshooting</a><a href="contact.html">Contact</a></div>
+      <div class="footer-col"><h4>Source</h4><a href="https://github.com/homgorn/n8n-saas-factory">GitHub</a><a href="https://github.com/n8n-io/n8n-docs">n8n docs</a><a href="how-it-works.html">How it works</a><a href="getting-started.html">Getting started</a></div>
+      <div class="footer-col"><h4>Project</h4><a href="https://github.com/homgorn/n8n-saas-factory/blob/main/feature_list.json">Features</a><a href="https://github.com/homgorn/n8n-saas-factory/blob/main/BACKLOG.md">Backlog</a><a href="https://github.com/homgorn/n8n-saas-factory/blob/main/CHANGELOG.md">Changelog</a><a href="https://github.com/homgorn/n8n-saas-factory/blob/main/LICENSE">Licence</a></div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 — <a href="https://github.com/homgorn/n8n-saas-factory">homgorn/n8n-saas-factory</a></p>
-      <p>This site is not affiliated with n8n GmbH. n8n docs are vendored, not redistributed.</p>
+      <p>© 2026 homgorn · AI universe development · Refertur · Telegram @realhikaz</p>
+      <p>n8n docs are vendored, not ours. Sustainable Use License. Not affiliated with n8n GmbH.</p>
     </div>
   </footer>
 </body>
