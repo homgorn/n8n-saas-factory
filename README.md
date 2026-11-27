@@ -82,7 +82,8 @@ Feature state lives in [`feature_list.json`](feature_list.json). Only `verifier`
 
 - **Repo**: https://github.com/homgorn/n8n-saas-factory
 - **Pages site**: EN at `/docs/index.html`, RU at `/docs/ru/index.html`
-- **Homepage**: https://homgorn.github.io/n8n-saas-factory/
+- **GitHub Pages**: https://homgorn.github.io/n8n-saas-factory/
+- **Cloudflare Pages**: https://n8n-saas-factory.pages.dev/
 
 ## Author
 
